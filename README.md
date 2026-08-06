@@ -5,3 +5,9 @@ Parse Set-Cookie headers from a text file into a table of cookie names, values, 
 ```sh
 node --experimental-strip-types src/cli.ts headers.txt
 ```
+
+Add `--json` for machine-readable output:
+
+```sh
+node --experimental-strip-types src/cli.ts headers.txt --json
+```
